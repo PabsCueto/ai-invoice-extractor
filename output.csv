@@ -1,0 +1,4 @@
+invoice_number,date,vendor_name,total_amount
+INV-001,2026-02-15,Tech Supplies LLC,1250.00
+INV-002,2026-02-16,Creative Design Studio,980.00
+INV-003,2026-02-17,Office Essentials Co.,430.50
